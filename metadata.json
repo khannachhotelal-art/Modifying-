@@ -1,0 +1,6 @@
+{
+  "name": "Modrinth Clone",
+  "description": "A Modrinth-inspired mod and plugin marketplace marketplace UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
